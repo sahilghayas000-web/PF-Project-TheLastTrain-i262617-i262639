@@ -1,0 +1,22 @@
+THE LAST TRAIN - GAME SUMMARY
+Result: DEFEAT
+Final score: 220
+Energy left: 18
+Time left: 0
+Objectives completed: 13 / 16
+  objective 0: yes
+  objective 1: yes
+  objective 2: yes
+  objective 3: yes
+  objective 4: yes
+  objective 5: yes
+  objective 6: yes
+  objective 7: yes
+  objective 8: yes
+  objective 9: yes
+  objective 10: yes
+  objective 11: yes
+  objective 12: no
+  objective 13: no
+  objective 14: no
+  objective 15: yes
